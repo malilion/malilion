@@ -16,9 +16,6 @@ export const shortName = (item, lang) => {
 export const ARROW = '<svg class="arr" viewBox="0 0 40 32"><path fill="currentColor" d="M0 11h22V0l18 16-18 16V21H0z"/></svg>'
 const PLAY = '<svg class="play" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30"/><path fill="#fff" d="M23 16l24 14-24 14z"/></svg>'
 
-/** A word on the split-flap board, one cell per character. */
-const flaps = (word) => [...word].map((ch) => `<s>${ch === ' ' ? '&nbsp;' : ch}</s>`).join('')
-
 export function buildTiles(S, lang, m) {
   const c = COPY[lang], W = m ? 400 : 900, T = {}
   const words = S.words[lang]
@@ -27,7 +24,7 @@ export function buildTiles(S, lang, m) {
   const card = (cls, { slug, name, desc, foot = '', extra = '' }, i = 0) =>
     `<div class="card ${cls} k${i}"><div class="ttl"><h3 data-fit>${esc(name)}</h3></div><div class="aw"></div>${slug === 'all-repos' ? `<div class="pic lionpic"><img src="${S.lion}"><i></i></div>` : pic(slug)}<div class="bd"><p data-fit>${esc(desc)}</p>${foot ? `<div class="ft"><b>${esc(foot)}</b>${ARROW}</div>` : ''}</div>${extra}</div>`
 
-  T.hero = '' // animated: see bento/hero.mjs
+  T.hero = '' // animated: see surf/hero.mjs
   put('cta-explore', 0.5, `<div class="cta a"><b data-fit>${c.explore}</b>${ARROW}</div>`)
   put('cta-ui', 0.5, `<div class="cta b"><b data-fit>${c.tryUi}</b>${ARROW}</div>`)
   put('featured', 1, `<div class="feat">${[
@@ -39,7 +36,7 @@ export function buildTiles(S, lang, m) {
   put('threads', 0.4, `<div class="box thr"><h3>${c.follow.join('<br>')}</h3><b data-fit>@malilion.dev</b></div>`)
   put('ui-docs', 0.5, `<div class="box docs"><div><h3 data-fit>${m ? c.docsShort : c.docs}</h3><p data-fit>${m ? 'Malilion UI' : 'malilion.github.io/MalilionUI'}</p></div>${ARROW}</div>`)
   put('ui-trailer', 0.5, `<div class="box trl"><div><h3>${m ? c.trailerShort : c.trailer.join('<br>')}</h3>${m ? '<p>YouTube</p>' : ''}</div>${PLAY}</div>`)
-  for (const [k, s] of Object.entries(c.sections)) put(`title-${k}`, 1, `<div class="title"><h2>${flaps(words[k])}</h2>${words[k] === s ? '' : `<span>${s}</span>`}<i></i></div>`)
+  for (const [k, s] of Object.entries(c.sections)) put(`title-${k}`, 1, `<div class="title"><h2>${words[k]}</h2>${words[k] === s ? '' : `<span>${s}</span>`}<i></i></div>`)
   CATS[lang].forEach((cat, ci) => {
     const items = INDEX[cat.slug], n = items.filter((i) => i.act !== 'more').length
     put(`band-${cat.slug}`, 1, `<div class="band b${ci}"><h2 data-fit>${m ? cat.name : cat.head}</h2><div><b>${ACT[lang].count(n)}</b>${m ? '' : `<small>${cat.sub}</small>`}</div></div>`)

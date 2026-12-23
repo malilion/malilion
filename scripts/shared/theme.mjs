@@ -5,11 +5,11 @@ export const AMBER = null
 export const GOLD2 = '#ffe08a'
 export const RED = '#ff6b3d'
 export const RED2 = null
-export const INK = '#211d29'
-export const WHITE = '#eef0f4'
+export const INK = '#14264a'
+export const WHITE = '#e8f3fa'
 export const TINT = null
-export const MUTED = '#c9c6d2'
-export const DIM = '#4a4556'
+export const MUTED = '#a9bbd6'
+export const DIM = '#3a5180'
 
 /** Empty margin around a card, corner radius, and frame lines as [colour, width, inset]. */
 export const PAD = 6

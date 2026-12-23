@@ -3,7 +3,7 @@
 //                              add tile names (hero, ui, now …) to redraw only those
 //
 // Every tile is a .webp, named <tile>-<lang> and, for phones, <tile>-m-<lang>.
-// The hero is an animated .svg that the style draws itself (bento/hero.mjs).
+// The hero is an animated .svg that the style draws itself (surf/hero.mjs).
 
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'

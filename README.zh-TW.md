@@ -8,89 +8,89 @@
 </div>
 
 <p>
-<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/hero-m-zh.svg"><img src="./assets/brand/bento/hero-zh.svg" width="100%" alt="碼力獅 MaliLion：把小點子，做成真的作品。白天是軟體工程師，晚上做元件庫、開發工具和 3D 世界。" /></picture></a>
+<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/hero-m-zh.svg"><img src="./assets/brand/surf/hero-zh.svg" width="100%" alt="碼力獅 MaliLion：把小點子，做成真的作品。白天是軟體工程師，晚上做元件庫、開發工具和 3D 世界。" /></picture></a>
 </p>
 
 <p>
-<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/cta-explore-m-zh.webp"><img src="./assets/brand/bento/cta-explore-zh.webp" width="49.9%" alt="看我的作品：作品、遊戲與工具" /></picture></a><!--
---><a href="https://malilion.github.io/MalilionUI/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/cta-ui-m-zh.webp"><img src="./assets/brand/bento/cta-ui-zh.webp" width="49.9%" alt="試用 Malilion UI：187 個 Vue／React 元件" /></picture></a>
+<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/cta-explore-m-zh.webp"><img src="./assets/brand/surf/cta-explore-zh.webp" width="49.9%" alt="看我的作品：作品、遊戲與工具" /></picture></a><!--
+--><a href="https://malilion.github.io/MalilionUI/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/cta-ui-m-zh.webp"><img src="./assets/brand/surf/cta-ui-zh.webp" width="49.9%" alt="試用 Malilion UI：187 個 Vue／React 元件" /></picture></a>
 </p>
 
 我是**碼力獅 MaliLion**，台灣的軟體工程師。白天用 Vue 和 .NET 打造企業系統，晚上做 [Malilion UI](https://malilion.github.io/MalilionUI/)（187 個 Vue／React 元件）、Local-first 開發工具，以及打開瀏覽器就能玩的遊戲和 3D 世界。
 
 <p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/featured-m-zh.webp"><img src="./assets/brand/bento/featured-zh.webp" width="100%" alt="精選作品：Malilion UI（187 個 Vue／React 元件）、碼力獅專案島（3D 作品集）、ContextLion、九重燼、Cow Pasture" /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/featured-m-zh.webp"><img src="./assets/brand/surf/featured-zh.webp" width="100%" alt="精選作品：Malilion UI（187 個 Vue／React 元件）、碼力獅專案島（3D 作品集）、ContextLion、九重燼、Cow Pasture" /></picture>
 </p>
 
 **直接前往 →** [Malilion UI](https://malilion.github.io/MalilionUI/) · [碼力獅專案島](https://www.malilion.com/world) · [ContextLion](https://github.com/malilion/ContextLion) · [九重燼](https://ithelp.ithome.com.tw/users/20183394/ironman/9059) · [Cow Pasture](https://github.com/malilion/cow-pasture)
 
 <p>
-<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/now-m-zh.webp"><img src="./assets/brand/bento/now-zh.webp" width="59.9%" alt="最近在做: AI 互動學習體驗, 小而專注的開發工具, 敘事遊戲與 Web 3D, 碼力獅品牌生態系. Build → Learn → Share → Build again." /></picture></a><!--
---><a href="https://www.threads.com/@malilion.dev"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/threads-m-zh.webp"><img src="./assets/brand/bento/threads-zh.webp" width="39.9%" alt="追蹤我的開發筆記：Threads @malilion.dev" /></picture></a>
+<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/now-m-zh.webp"><img src="./assets/brand/surf/now-zh.webp" width="59.9%" alt="最近在做: AI 互動學習體驗, 小而專注的開發工具, 敘事遊戲與 Web 3D, 碼力獅品牌生態系. Build → Learn → Share → Build again." /></picture></a><!--
+--><a href="https://www.threads.com/@malilion.dev"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/threads-m-zh.webp"><img src="./assets/brand/surf/threads-zh.webp" width="39.9%" alt="追蹤我的開發筆記：Threads @malilion.dev" /></picture></a>
 </p>
 
 <p>
 <a href="https://www.npmjs.com/package/@malilion/ui"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/malilion/malilion/gh-pages/npm-version-m-zh.svg"><img src="https://raw.githubusercontent.com/malilion/malilion/gh-pages/npm-version-zh.svg" width="49.9%" alt="@malilion/ui 的 npm 最新版本" /></picture></a><!--
 --><a href="https://www.npmjs.com/package/@malilion/ui"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/malilion/malilion/gh-pages/npm-downloads-m-zh.svg"><img src="https://raw.githubusercontent.com/malilion/malilion/gh-pages/npm-downloads-zh.svg" width="49.9%" alt="@malilion/ui 近 30 天下載次數" /></picture></a><!--
---><a href="https://malilion.github.io/MalilionUI/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/ui-docs-m-zh.webp"><img src="./assets/brand/bento/ui-docs-zh.webp" width="49.9%" alt="Malilion UI 187 個元件的線上文件與展示" /></picture></a><!--
---><a href="https://www.youtube.com/watch?v=ElXvObJbIFY"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/ui-trailer-m-zh.webp"><img src="./assets/brand/bento/ui-trailer-zh.webp" width="49.9%" alt="在 YouTube 觀看 Malilion UI 預告片" /></picture></a>
+--><a href="https://malilion.github.io/MalilionUI/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/ui-docs-m-zh.webp"><img src="./assets/brand/surf/ui-docs-zh.webp" width="49.9%" alt="Malilion UI 187 個元件的線上文件與展示" /></picture></a><!--
+--><a href="https://www.youtube.com/watch?v=ElXvObJbIFY"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/ui-trailer-m-zh.webp"><img src="./assets/brand/surf/ui-trailer-zh.webp" width="49.9%" alt="在 YouTube 觀看 Malilion UI 預告片" /></picture></a>
 </p>
 
-<h3 id="universe"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/title-universe-m-zh.webp"><img src="./assets/brand/bento/title-universe-zh.webp" width="100%" alt="下班後做的：碼力獅宇宙" /></picture></h3>
+<h3 id="universe"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/title-universe-m-zh.webp"><img src="./assets/brand/surf/title-universe-zh.webp" width="100%" alt="航點：碼力獅宇宙" /></picture></h3>
 
 <p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/band-ai-tools-m-zh.webp"><img src="./assets/brand/bento/band-ai-tools-zh.webp" width="100%" alt="AI 與開發工具: 留在本機的工具" /></picture><br />
-<a href="https://malilion.github.io/AURA-REC/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-aura-rec-m-zh.webp"><img src="./assets/brand/bento/proj-aura-rec-zh.webp" width="33.2%" alt="AURA REC: 免費開源、隱私優先的螢幕錄影與教學剪輯工具，桌面與瀏覽器都能用。" /></picture></a><!--
---><a href="https://github.com/malilion/StockLion"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-stocklion-m-zh.webp"><img src="./assets/brand/bento/proj-stocklion-zh.webp" width="33.2%" alt="StockLion 股力獅: 瀏覽器擴充功能：在任何網頁看台股報價與自選清單。" /></picture></a><!--
---><a href="https://malilion.github.io/Malilion-AI-Radar/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-ai-radar-m-zh.webp"><img src="./assets/brand/bento/proj-ai-radar-zh.webp" width="33.2%" alt="Malilion AI Radar: 每小時自動更新的新聞與 AI 情報網站。" /></picture></a><!--
---><a href="https://github.com/malilion/DevTraceLion"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-devtrace-m-zh.webp"><img src="./assets/brand/bento/proj-devtrace-zh.webp" width="33.2%" alt="DevTrace Lion: 在 DevTools 內做 Local-first API 除錯，不需任何權限。" /></picture></a><!--
---><a href="https://malilion.github.io/github-repo-landing-page-skill/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-landing-skill-m-zh.webp"><img src="./assets/brand/bento/proj-landing-skill-zh.webp" width="33.2%" alt="Repo Landing Page Skill: 把任何 GitHub repo 變成形象頁的 agent skill。" /></picture></a><!--
---><a href="https://github.com/malilion/editorial-photo-poster"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-photo-skills-m-zh.webp"><img src="./assets/brand/bento/proj-photo-skills-zh.webp" width="33.2%" alt="Codex photo skills: 照片轉成編輯風海報、珠寶概念與旅行書籤。" /></picture></a>
-</p>
-
-<p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/band-games-m-zh.webp"><img src="./assets/brand/bento/band-games-zh.webp" width="100%" alt="遊戲: 打開就能玩的遊戲" /></picture><br />
-<a href="https://malilion.github.io/Snowboarding/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-powder-rush-m-zh.webp"><img src="./assets/brand/bento/proj-powder-rush-zh.webp" width="33.2%" alt="POWDER RUSH 粉雪狂飆: 單板滑雪 3D 動作遊戲：3,200 公尺賽道、18 個跳台。" /></picture></a><!--
---><a href="https://malilion.github.io/neon-taipei-overdrive/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-neon-taipei-m-zh.webp"><img src="./assets/brand/bento/proj-neon-taipei-zh.webp" width="33.2%" alt="Neon Taipei Overdrive: 雨夜台北的賽博龐克動作遊戲，只有一個 HTML 檔。" /></picture></a><!--
---><a href="https://malilion.github.io/shuangyue-wenjian/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-shuangyue-m-zh.webp"><img src="./assets/brand/bento/proj-shuangyue-zh.webp" width="33.2%" alt="霜月問劍: 俯視角武俠動作，三關，每關有兩階段 Boss。" /></picture></a><!--
---><a href="https://malilion.github.io/prachute/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-cloud-dive-m-zh.webp"><img src="./assets/brand/bento/proj-cloud-dive-zh.webp" width="33.2%" alt="Cloud Dive 雲海跳傘: 從 4,000 公尺穿越金色雲海，降落在靶心。" /></picture></a><!--
---><a href="https://malilion.github.io/star-garden-rumble/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-star-garden-m-zh.webp"><img src="./assets/brand/bento/proj-star-garden-zh.webp" width="33.2%" alt="Star Garden Rumble: 浮島上的低面數 3D 物理防守遊戲。" /></picture></a><!--
---><a href="https://malilion.github.io/Polar-Bear-BBQ-Game/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-polar-bbq-m-zh.webp"><img src="./assets/brand/bento/proj-polar-bbq-zh.webp" width="33.2%" alt="Polar Bear BBQ 3D: Blender 建模、Three.js 呈現的北極熊烤肉店。" /></picture></a>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/band-ai-tools-m-zh.webp"><img src="./assets/brand/surf/band-ai-tools-zh.webp" width="100%" alt="AI 與開發工具: 留在本機的工具" /></picture><br />
+<a href="https://malilion.github.io/AURA-REC/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-aura-rec-m-zh.webp"><img src="./assets/brand/surf/proj-aura-rec-zh.webp" width="33.2%" alt="AURA REC: 免費開源、隱私優先的螢幕錄影與教學剪輯工具，桌面與瀏覽器都能用。" /></picture></a><!--
+--><a href="https://github.com/malilion/StockLion"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-stocklion-m-zh.webp"><img src="./assets/brand/surf/proj-stocklion-zh.webp" width="33.2%" alt="StockLion 股力獅: 瀏覽器擴充功能：在任何網頁看台股報價與自選清單。" /></picture></a><!--
+--><a href="https://malilion.github.io/Malilion-AI-Radar/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-ai-radar-m-zh.webp"><img src="./assets/brand/surf/proj-ai-radar-zh.webp" width="33.2%" alt="Malilion AI Radar: 每小時自動更新的新聞與 AI 情報網站。" /></picture></a><!--
+--><a href="https://github.com/malilion/DevTraceLion"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-devtrace-m-zh.webp"><img src="./assets/brand/surf/proj-devtrace-zh.webp" width="33.2%" alt="DevTrace Lion: 在 DevTools 內做 Local-first API 除錯，不需任何權限。" /></picture></a><!--
+--><a href="https://malilion.github.io/github-repo-landing-page-skill/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-landing-skill-m-zh.webp"><img src="./assets/brand/surf/proj-landing-skill-zh.webp" width="33.2%" alt="Repo Landing Page Skill: 把任何 GitHub repo 變成形象頁的 agent skill。" /></picture></a><!--
+--><a href="https://github.com/malilion/editorial-photo-poster"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-photo-skills-m-zh.webp"><img src="./assets/brand/surf/proj-photo-skills-zh.webp" width="33.2%" alt="Codex photo skills: 照片轉成編輯風海報、珠寶概念與旅行書籤。" /></picture></a>
 </p>
 
 <p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/band-worlds-m-zh.webp"><img src="./assets/brand/bento/band-worlds-zh.webp" width="100%" alt="互動世界: 走得進去的世界" /></picture><br />
-<a href="https://malilion.github.io/The-Nocturne-Atlas/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-nocturne-m-zh.webp"><img src="./assets/brand/bento/proj-nocturne-zh.webp" width="33.2%" alt="The Nocturne Atlas: 由種子驅動的 3D 魔法世界，Three.js + TypeScript。" /></picture></a><!--
---><a href="https://malilion.github.io/Painterly-Meadow/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-meadow-m-zh.webp"><img src="./assets/brand/bento/proj-meadow-zh.webp" width="33.2%" alt="風之草原: 單一 Three.js 檔案的手繪風 NPR 自然沙盒。" /></picture></a><!--
---><a href="https://malilion.github.io/fuji-sakura-vista/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-fuji-m-zh.webp"><img src="./assets/brand/bento/proj-fuji-zh.webp" width="33.2%" alt="Fuji Sakura Vista: Blender 程式生成的富士山黎明場景，附 Three.js 展示。" /></picture></a><!--
---><a href="https://malilion.github.io/bee_scene/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-bee-m-zh.webp"><img src="./assets/brand/bento/proj-bee-zh.webp" width="33.2%" alt="Realistic Bee &amp; Flowers: 蜜蜂在草原採花的互動 3D 場景，單一離線 HTML 檔。" /></picture></a><!--
---><a href="https://malilion.github.io/my-bear-jelly/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-gummy-m-zh.webp"><img src="./assets/brand/bento/proj-gummy-zh.webp" width="33.2%" alt="Gummy/Bears.: 會晃動的軟糖熊，每個像素都由 shader 算出。" /></picture></a><!--
---><a href="https://github.com/malilion?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-all-repos-m-zh.webp"><img src="./assets/brand/bento/proj-all-repos-zh.webp" width="33.2%" alt="全部 repo: 其他實驗、工具與作品都在這裡。" /></picture></a>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/band-games-m-zh.webp"><img src="./assets/brand/surf/band-games-zh.webp" width="100%" alt="遊戲: 打開就能玩的遊戲" /></picture><br />
+<a href="https://malilion.github.io/Snowboarding/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-powder-rush-m-zh.webp"><img src="./assets/brand/surf/proj-powder-rush-zh.webp" width="33.2%" alt="POWDER RUSH 粉雪狂飆: 單板滑雪 3D 動作遊戲：3,200 公尺賽道、18 個跳台。" /></picture></a><!--
+--><a href="https://malilion.github.io/neon-taipei-overdrive/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-neon-taipei-m-zh.webp"><img src="./assets/brand/surf/proj-neon-taipei-zh.webp" width="33.2%" alt="Neon Taipei Overdrive: 雨夜台北的賽博龐克動作遊戲，只有一個 HTML 檔。" /></picture></a><!--
+--><a href="https://malilion.github.io/shuangyue-wenjian/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-shuangyue-m-zh.webp"><img src="./assets/brand/surf/proj-shuangyue-zh.webp" width="33.2%" alt="霜月問劍: 俯視角武俠動作，三關，每關有兩階段 Boss。" /></picture></a><!--
+--><a href="https://malilion.github.io/prachute/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-cloud-dive-m-zh.webp"><img src="./assets/brand/surf/proj-cloud-dive-zh.webp" width="33.2%" alt="Cloud Dive 雲海跳傘: 從 4,000 公尺穿越金色雲海，降落在靶心。" /></picture></a><!--
+--><a href="https://malilion.github.io/star-garden-rumble/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-star-garden-m-zh.webp"><img src="./assets/brand/surf/proj-star-garden-zh.webp" width="33.2%" alt="Star Garden Rumble: 浮島上的低面數 3D 物理防守遊戲。" /></picture></a><!--
+--><a href="https://malilion.github.io/Polar-Bear-BBQ-Game/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-polar-bbq-m-zh.webp"><img src="./assets/brand/surf/proj-polar-bbq-zh.webp" width="33.2%" alt="Polar Bear BBQ 3D: Blender 建模、Three.js 呈現的北極熊烤肉店。" /></picture></a>
 </p>
 
 <p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/band-creative-m-zh.webp"><img src="./assets/brand/bento/band-creative-zh.webp" width="100%" alt="創意程式: 會畫畫的程式" /></picture><br />
-<a href="https://malilion.github.io/BlockUI/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-blockui-m-zh.webp"><img src="./assets/brand/bento/proj-blockui-zh.webp" width="33.2%" alt="BlockUI: 像素合成遊戲風 React 元件庫，五種主題，WCAG 2.2 AA。" /></picture></a><!--
---><a href="https://github.com/malilion/lyricreel"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-lyricreel-m-zh.webp"><img src="./assets/brand/bento/proj-lyricreel-zh.webp" width="33.2%" alt="lyricreel: 輸入歌曲與歌詞，輸出跟著節拍走的歌詞 MV。" /></picture></a><!--
---><a href="https://github.com/malilion/riso-mv-kit"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-riso-m-zh.webp"><img src="./assets/brand/bento/proj-riso-zh.webp" width="33.2%" alt="riso-mv-kit: 用程式繪製的 Riso 印刷風繪本 MV。" /></picture></a><!--
---><a href="https://malilion.github.io/inkfx/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-inkfx-m-zh.webp"><img src="./assets/brand/bento/proj-inkfx-zh.webp" width="33.2%" alt="InkFX: 程式生成的水墨武俠特效：132 種可重現效果。" /></picture></a><!--
---><a href="https://malilion.github.io/oledfx/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-oledfx-m-zh.webp"><img src="./assets/brand/bento/proj-oledfx-zh.webp" width="33.2%" alt="oledfx: 小螢幕動畫，匯出成 OLED 可用的 C 標頭檔。" /></picture></a><!--
---><a href="https://malilion.github.io/fx-skill-kit/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/proj-fx-skill-kit-m-zh.webp"><img src="./assets/brand/bento/proj-fx-skill-kit-zh.webp" width="33.2%" alt="fx-skill-kit: 零依賴特效套件，含品質檢查與 MCP 工具。" /></picture></a>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/band-worlds-m-zh.webp"><img src="./assets/brand/surf/band-worlds-zh.webp" width="100%" alt="互動世界: 走得進去的世界" /></picture><br />
+<a href="https://malilion.github.io/The-Nocturne-Atlas/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-nocturne-m-zh.webp"><img src="./assets/brand/surf/proj-nocturne-zh.webp" width="33.2%" alt="The Nocturne Atlas: 由種子驅動的 3D 魔法世界，Three.js + TypeScript。" /></picture></a><!--
+--><a href="https://malilion.github.io/Painterly-Meadow/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-meadow-m-zh.webp"><img src="./assets/brand/surf/proj-meadow-zh.webp" width="33.2%" alt="風之草原: 單一 Three.js 檔案的手繪風 NPR 自然沙盒。" /></picture></a><!--
+--><a href="https://malilion.github.io/fuji-sakura-vista/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-fuji-m-zh.webp"><img src="./assets/brand/surf/proj-fuji-zh.webp" width="33.2%" alt="Fuji Sakura Vista: Blender 程式生成的富士山黎明場景，附 Three.js 展示。" /></picture></a><!--
+--><a href="https://malilion.github.io/bee_scene/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-bee-m-zh.webp"><img src="./assets/brand/surf/proj-bee-zh.webp" width="33.2%" alt="Realistic Bee &amp; Flowers: 蜜蜂在草原採花的互動 3D 場景，單一離線 HTML 檔。" /></picture></a><!--
+--><a href="https://malilion.github.io/my-bear-jelly/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-gummy-m-zh.webp"><img src="./assets/brand/surf/proj-gummy-zh.webp" width="33.2%" alt="Gummy/Bears.: 會晃動的軟糖熊，每個像素都由 shader 算出。" /></picture></a><!--
+--><a href="https://github.com/malilion?tab=repositories"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-all-repos-m-zh.webp"><img src="./assets/brand/surf/proj-all-repos-zh.webp" width="33.2%" alt="全部 repo: 其他實驗、工具與作品都在這裡。" /></picture></a>
 </p>
-
-<h3 id="stack"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/title-stack-m-zh.webp"><img src="./assets/brand/bento/title-stack-zh.webp" width="100%" alt="工具箱：技術棧" /></picture></h3>
 
 <p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/stack-m-zh.webp"><img src="./assets/brand/bento/stack-zh.webp" width="100%" alt="語言與核心：HTML、CSS、JavaScript、TypeScript、PHP、C#、.NET。框架與前端：Laravel、Vue、React、Next.js、Vite、Pinia、Tailwind CSS。雲端與資料：AWS、Docker、Vercel、Cloudflare、Supabase、PostgreSQL、MySQL。工具與互動：Git、GitHub、GitLab、pnpm、Obsidian、Three.js、Godot" /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/band-creative-m-zh.webp"><img src="./assets/brand/surf/band-creative-zh.webp" width="100%" alt="創意程式: 會畫畫的程式" /></picture><br />
+<a href="https://malilion.github.io/BlockUI/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-blockui-m-zh.webp"><img src="./assets/brand/surf/proj-blockui-zh.webp" width="33.2%" alt="BlockUI: 像素合成遊戲風 React 元件庫，五種主題，WCAG 2.2 AA。" /></picture></a><!--
+--><a href="https://github.com/malilion/lyricreel"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-lyricreel-m-zh.webp"><img src="./assets/brand/surf/proj-lyricreel-zh.webp" width="33.2%" alt="lyricreel: 輸入歌曲與歌詞，輸出跟著節拍走的歌詞 MV。" /></picture></a><!--
+--><a href="https://github.com/malilion/riso-mv-kit"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-riso-m-zh.webp"><img src="./assets/brand/surf/proj-riso-zh.webp" width="33.2%" alt="riso-mv-kit: 用程式繪製的 Riso 印刷風繪本 MV。" /></picture></a><!--
+--><a href="https://malilion.github.io/inkfx/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-inkfx-m-zh.webp"><img src="./assets/brand/surf/proj-inkfx-zh.webp" width="33.2%" alt="InkFX: 程式生成的水墨武俠特效：132 種可重現效果。" /></picture></a><!--
+--><a href="https://malilion.github.io/oledfx/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-oledfx-m-zh.webp"><img src="./assets/brand/surf/proj-oledfx-zh.webp" width="33.2%" alt="oledfx: 小螢幕動畫，匯出成 OLED 可用的 C 標頭檔。" /></picture></a><!--
+--><a href="https://malilion.github.io/fx-skill-kit/"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/proj-fx-skill-kit-m-zh.webp"><img src="./assets/brand/surf/proj-fx-skill-kit-zh.webp" width="33.2%" alt="fx-skill-kit: 零依賴特效套件，含品質檢查與 MCP 工具。" /></picture></a>
 </p>
 
-<h3 id="experience"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/title-experience-m-zh.webp"><img src="./assets/brand/bento/title-experience-zh.webp" width="100%" alt="上班獅履歷：經歷" /></picture></h3>
+<h3 id="stack"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/title-stack-m-zh.webp"><img src="./assets/brand/surf/title-stack-zh.webp" width="100%" alt="行李：技術棧" /></picture></h3>
 
 <p>
-<picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/career-m-zh.webp"><img src="./assets/brand/bento/career-zh.webp" width="100%" alt="2023: 軟體工程師, 新創公司 (Laravel · MySQL · REST API · Docker · 企業內部系統). 2024–2026: 軟體工程師, 工業電腦公司 (ASP.NET Core · Vue.js · MSSQL / Oracle · 內部平台). 2026–現在: 軟體工程師, 科技業 (Vue.js · .NET Core API · 系統架構 · 團隊開發規範). 把真實營運問題轉成可維護的系統，再把學到的東西帶進Side Project 與開源作品。 證照：AWS Certified Cloud Practitioner、AWS Certified AI Practitioner、Microsoft MTA 資料庫、網路、軟體開發基礎" /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/stack-m-zh.webp"><img src="./assets/brand/surf/stack-zh.webp" width="100%" alt="語言與核心：HTML、CSS、JavaScript、TypeScript、PHP、C#、.NET。框架與前端：Laravel、Vue、React、Next.js、Vite、Pinia、Tailwind CSS。雲端與資料：AWS、Docker、Vercel、Cloudflare、Supabase、PostgreSQL、MySQL。工具與互動：Git、GitHub、GitLab、pnpm、Obsidian、Three.js、Godot" /></picture>
 </p>
 
-<h3 id="activity"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/title-activity-m-zh.webp"><img src="./assets/brand/bento/title-activity-zh.webp" width="100%" alt="開工紀錄：活動" /></picture></h3>
+<h3 id="experience"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/title-experience-m-zh.webp"><img src="./assets/brand/surf/title-experience-zh.webp" width="100%" alt="飛行紀錄：經歷" /></picture></h3>
+
+<p>
+<picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/career-m-zh.webp"><img src="./assets/brand/surf/career-zh.webp" width="100%" alt="2023: 軟體工程師, 新創公司 (Laravel · MySQL · REST API · Docker · 企業內部系統). 2024–2026: 軟體工程師, 工業電腦公司 (ASP.NET Core · Vue.js · MSSQL / Oracle · 內部平台). 2026–現在: 軟體工程師, 科技業 (Vue.js · .NET Core API · 系統架構 · 團隊開發規範). 把真實營運問題轉成可維護的系統，再把學到的東西帶進Side Project 與開源作品。 證照：AWS Certified Cloud Practitioner、AWS Certified AI Practitioner、Microsoft MTA 資料庫、網路、軟體開發基礎" /></picture>
+</p>
+
+<h3 id="activity"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/title-activity-m-zh.webp"><img src="./assets/brand/surf/title-activity-zh.webp" width="100%" alt="浪況：活動" /></picture></h3>
 
 <p>
 <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/malilion/malilion/gh-pages/activity-pulse-m-dark-zh.svg"><img src="https://raw.githubusercontent.com/malilion/malilion/gh-pages/activity-pulse-dark-zh.svg" width="100%" alt="近一年：總貢獻、目前與最長連續天數、單日最多，以及每週貢獻走勢" /></picture><!--
@@ -108,5 +108,5 @@
 </p>
 
 <p>
-<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/bento/bye-m-zh.webp"><img src="./assets/brand/bento/bye-zh.webp" width="100%" alt="謝謝你看到這裡。 看看作品、追蹤實驗，或到 Threads 打聲招呼。 malilion.com · @malilion.dev · github.com/malilion" /></picture></a>
+<a href="https://malilion.com"><picture><source media="(max-width: 600px)" srcset="./assets/brand/surf/bye-m-zh.webp"><img src="./assets/brand/surf/bye-zh.webp" width="100%" alt="謝謝你看到這裡。 看看作品、追蹤實驗，或到 Threads 打聲招呼。 malilion.com · @malilion.dev · github.com/malilion" /></picture></a>
 </p>

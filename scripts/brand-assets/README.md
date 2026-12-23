@@ -1,37 +1,39 @@
-# README tiles: Bento wall (便當格儀表板)
+# README tiles: Surf trip (衝浪旅程)
 
 This branch holds one look of the profile README. The others are `style/comic`, `style/pixel`,
-`style/cinema`, `style/matchbox`, `style/foil`, `style/poster` and `style/street`.
+`style/cinema`, `style/matchbox`, `style/foil`, `style/poster`, `style/street` and `style/bento`.
 
-The top picture is a 16-second loop: MaliLion works until 17:59, runs across every card at 18:00
-and switches it to side-project mode, builds all night, and is hauled back to the desk at 09:00.
+The top picture is a 16-second loop: a paper plane carries the whole wall between two of
+MaliLion's own worlds, Project Island (sun, big waves) and Neon Taipei (night, rain, flat water).
 
 ## Switch the profile to this look
 
-1. GitHub → repository **Settings** → **General** → **Default branch** → choose `style/bento`.
+1. GitHub → repository **Settings** → **General** → **Default branch** → choose `style/surf`.
    The profile page shows the README of the default branch.
-2. **Actions** → *Generate Malilion UI profile cards* → **Run workflow** → choose `style/bento`. This redraws the npm and
+2. **Actions** → *Generate Malilion UI profile cards* → **Run workflow** → choose `style/surf`. This redraws the npm and
    activity cards in this look. Without it they change at the next run, every 6 hours.
 
 ## Redraw the tiles
 
 ```bash
 npm install
-node render.mjs bento        # needs Playwright's Chromium
-node render.mjs bento hero   # only the animation; any other tile name works too
+node render.mjs surf        # needs Playwright's Chromium
+node render.mjs surf hero   # only the animation; any other tile name works too
 ```
 
-- `bento/hero.mjs`: the animation. Its words are in `T`, the times of the story in `LEAP`, `HOME`,
-  `ALARM`, `ROPE` and `BACK`, and the cards' places and the running route in `LAYOUT`.
-- `bento/lion.mjs`: the lion's faces and poses. `bento/type.mjs`: turns text into outlines.
+- `surf/hero.mjs`: the animation. Its words are in `T`, the times of the two flights in `GO` and
+  `RETURN`, and the cards' places and the plane's routes in `LAYOUT`.
+- `surf/lion.mjs`: the lion's faces and poses. `surf/stage.mjs`: looping, flap strips and curves.
+  `surf/type.mjs`: turns text into outlines.
 - `data.mjs`: every other word, link and list. The component count is `COMPONENTS`.
-- `tiles.mjs`: the markup and layout of the tiles below the animation; `styles/bento.mjs` is their look.
+- `tiles.mjs`: the markup and layout of the tiles below the animation; `styles/surf.mjs` is their look.
 - `build-glyphs.mjs` (`npm run glyphs`): outlines of the characters in the npm and activity cards.
   Run it after changing words in `../profile-cards/cards/`. Colours are in `../shared/theme.mjs`.
 
-Everything in the animation is drawn in advance: battery, messages, weather and commits are part of
-the story, not live data. The live numbers are in the npm and activity cards further down.
-People who turn on "reduce motion" see a still of the night.
+Everything in the animation is drawn in advance: waves, weather and mood are part of the story, not
+live data. The component count, games, certificates and "now building" list come from `data.mjs` or
+match it. The live numbers are in the npm and activity cards further down.
+People who turn on "reduce motion" see a still of Project Island.
 
 ## Pictures
 
