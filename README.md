@@ -4,7 +4,7 @@
   <a href="https://github.com/malilion?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/F1EDE6"><img src="https://cdn.simpleicons.org/github/111111" width="20" height="20" alt="GitHub Repositories" /></picture></a>&nbsp;
   <a href="https://www.npmjs.com/package/@malilion/ui"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/npm/CB3837"><img src="https://cdn.simpleicons.org/npm/CB3837" width="20" height="20" alt="npm @malilion/ui" /></picture></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/malilion/malilion/blob/main/README.md">English</a> · <a href="https://github.com/malilion/malilion/blob/main/README.zh-TW.md">繁體中文</a>
+  <a href="./README.md">English</a> · <a href="./README.zh-TW.md">繁體中文</a>
 </div>
 
 <p>
