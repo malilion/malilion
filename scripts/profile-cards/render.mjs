@@ -1,6 +1,6 @@
 // Renders the profile README's GitHub cards with Malilion UI and writes standalone SVGs
 // (dark / light × en / zh-TW): stats, streak, languages, monthly bars and the paw heatmap,
-// plus the comic activity panels (cards/bento.mjs) and the live npm tiles (cards/npm.mjs) the README uses.
+// plus the activity panels (cards/bento.mjs) and the live npm tiles (cards/npm.mjs) the README uses.
 //
 // Usage: GITHUB_TOKEN=... GITHUB_USER=malilion node render.mjs [outDir]
 
