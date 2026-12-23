@@ -1,83 +1,47 @@
-// Malilion UI npm tiles for the README, in the same style as the brand's
-// Malilion UI tile (warm metal gradient, gold accents). Plain SVG.
+// Malilion UI npm tiles for the README, drawn with the shared comic kit.
 //
-//   npm-version    600 × 150  |  npm-downloads 600 × 150
+//   npm-version    600 × 170  |  npm-downloads 600 × 170
 //   *-m            300 × 200  (phone, half of a ~360px screen)
 
-const FONT = "'Inter', 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif"
-const MONO = "'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace"
-const GOLD = '#F0AD2F'
-const INK = '#FFFFFF'
-const MUTED = '#CDBDA9'
-const LABEL = '#D9B27A'
+import { GOLD, INK, K, RED, WHITE, edge, halftone, lean, panel, svg, text, width } from '../../shared/kit.mjs'
 
 const strings = {
-  en: { pkg: 'NPM PACKAGE', latest: 'latest', downloads: 'DOWNLOADS', perMonth: 'last 30 days', install: 'npm i @malilion/ui' },
-  zh: { pkg: 'NPM 套件', latest: '最新版本', downloads: '下載次數', perMonth: '近 30 天', install: 'npm i @malilion/ui' },
+  en: { latest: 'latest on npm', downloads: 'downloads, last 30 days', downloadsM: 'downloads / 30 days', install: 'npm i @malilion/ui' },
+  zh: { latest: 'npm 最新版本', downloads: '次下載，近 30 天', downloadsM: '次下載 / 30 天', install: 'npm i @malilion/ui' },
 }
 
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-const text = (x, y, s, { size = 16, weight = 400, fill, font = FONT, anchor = 'start', ls = 0 } = {}) =>
-  `<text x="${x}" y="${y}" font-family="${font}" font-size="${size}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}"${ls ? ` letter-spacing="${ls}"` : ''}>${esc(s)}</text>`
-const numWidth = (s, size, ls = 0) => [...String(s)].reduce((w, ch) => w + (/[,.]/.test(ch) ? size * 0.28 : size * 0.6) + ls, 0)
-
-function svg(W, H, aria, body) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(aria)}">
-<title>${esc(aria)}</title>
-<defs>
-  <linearGradient id="ui" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B1611"/><stop offset="1" stop-color="#3D2A14"/></linearGradient>
-  <clipPath id="tile"><rect x="8" y="8" width="${W - 16}" height="${H - 16}" rx="24"/></clipPath>
-</defs>
-<rect x="8" y="8" width="${W - 16}" height="${H - 16}" rx="24" fill="url(#ui)"/>
-${body}
-</svg>
-`
-}
-
-// A generic package box (not the npm logo).
-const box = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})">
-  <path d="M0 -26 L26 -13 L26 15 L0 28 L-26 15 L-26 -13 Z" fill="${GOLD}" opacity="0.18"/>
-  <path d="M0 -26 L26 -13 L0 0 L-26 -13 Z" fill="${GOLD}"/>
-  <path d="M-26 -13 L0 0 V28 L-26 15 Z" fill="#C98A18"/><path d="M26 -13 L0 0 V28 L26 15 Z" fill="#A86E10"/>
-  <path d="M-13 -19.5 L13 -6.5" stroke="#FFF3D1" stroke-width="3" opacity="0.7"/></g>`
-
-function spark(values, x0, x1, top, bottom) {
+function bars(values, x0, x1, bottom, height) {
   const max = Math.max(1, ...values)
-  const step = (x1 - x0) / Math.max(1, values.length - 1)
-  const pts = values.map((v, i) => `${(x0 + i * step).toFixed(1)},${(bottom - ((bottom - top) * v) / max).toFixed(1)}`)
-  const last = pts[pts.length - 1].split(',')
-  return `<polyline points="${x0},${bottom} ${pts.join(' ')} ${x1},${bottom}" fill="${GOLD}" fill-opacity="0.16" stroke="none"/>
-<polyline points="${pts.join(' ')}" fill="none" stroke="${GOLD}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="${last[0]}" cy="${last[1]}" r="4.5" fill="${GOLD}"/>`
+  const best = values.lastIndexOf(max)
+  const step = (x1 - x0) / values.length
+  return values
+    .map((v, i) => {
+      const h = Math.max(3, (height * v) / max)
+      return `<polygon points="${lean(x0 + i * step, bottom - h, step * 0.7 + K * h, h)}" fill="${i === best ? RED : GOLD}"/>`
+    })
+    .join('')
 }
 
 export function renderNpmCards(npm, lang) {
   const s = strings[lang]
   const v = `v${npm.version}`
   const dl = npm.monthly.toLocaleString(lang === 'zh' ? 'zh-TW' : 'en-US')
-  const verAria = `@malilion/ui ${v} (${s.latest}) — ${s.install}`
-  const dlAria = `@malilion/ui: ${dl} ${s.downloads.toLowerCase()} (${s.perMonth})`
+  const verAria = `@malilion/ui ${v}, ${s.latest}. ${s.install}`
+  const dlAria = `@malilion/ui: ${dl} ${s.downloads}`
+  const install = (x, y, size) => {
+    const w = width(s.install, size) + size * 2, h = size * 2
+    return `<polygon points="${lean(x, y, w, h)}" fill="${INK}"/>${text(x + size, y + h * 0.68, s.install, { size, fill: GOLD })}`
+  }
+  const version = (W, H, phone) => svg(W, H, verAria, `${panel(0, 0, W, H, { fill: GOLD, art: halftone(-10, H - 100, W + 40, 10, 20, '#F39200') })}
+${text(edge(phone ? 18 : 30, 0, H, 70), phone ? 80 : 88, v, { size: phone ? 52 : 68, face: 'D', fit: phone ? 230 : 320 })}
+${phone ? `${text(24, 116, s.latest, { size: 22 })}${install(14, 140, 20)}` : `${text(36, 130, s.latest, { size: 21 })}${install(284, 98, 21)}`}`)
+  const downloads = (W, H, phone) => svg(W, H, dlAria, `${panel(0, 0, W, H, { fill: INK, line: GOLD, art: phone ? bars(npm.daily, 16, 276, H - 14, 56) : bars(npm.daily, 270, 566, H - 26, 116) })}
+${text(edge(phone ? 18 : 30, 0, H, 70), phone ? 74 : 88, dl, { size: phone ? 52 : 68, face: 'D', fill: WHITE, fit: phone ? 230 : 210 })}
+${text(phone ? 26 : 36, phone ? 108 : 130, phone ? s.downloadsM : s.downloads, { size: phone ? 22 : 20, fill: '#D9CDBB', fit: phone ? 230 : 224 })}`)
   return {
-    'npm-version': svg(600, 150, verAria, `
-${text(36, 50, `${s.pkg} · @malilion/ui`, { size: 13, weight: 700, fill: LABEL, font: MONO, ls: 1.8 })}
-${text(34, 110, v, { size: 52, weight: 800, fill: GOLD, ls: -1.5 })}
-${text(34 + numWidth(v, 52, -1.5) + 4, 110, s.latest, { size: 16, weight: 600, fill: MUTED })}
-<rect x="300" y="84" width="212" height="36" rx="10" fill="#120E0A" stroke="${GOLD}" stroke-opacity="0.35"/>
-${text(316, 108, `$ ${s.install}`, { size: 14, fill: '#F3DDB6', font: MONO })}
-${box(540, 60, 0.9)}`),
-    'npm-downloads': svg(600, 150, dlAria, `
-${text(36, 50, `${s.downloads} · ${s.perMonth}`, { size: 13, weight: 700, fill: LABEL, font: MONO, ls: 1.8 })}
-${text(34, 112, dl, { size: 56, weight: 800, fill: INK, ls: -2 })}
-<g clip-path="url(#tile)">${spark(npm.daily, 250, 560, 52, 116)}</g>`),
-    'npm-version-m': svg(300, 200, verAria, `
-${text(24, 52, 'NPM', { size: 18, weight: 700, fill: LABEL, font: MONO, ls: 2 })}
-${text(22, 124, v, { size: 50, weight: 800, fill: GOLD, ls: -1.5 })}
-${text(24, 164, s.latest, { size: 20, weight: 600, fill: MUTED })}
-${box(250, 50, 0.7)}`),
-    'npm-downloads-m': svg(300, 200, dlAria, `
-${text(24, 52, s.downloads, { size: 18, weight: 700, fill: LABEL, font: MONO, ls: 2 })}
-${text(22, 124, dl, { size: 54, weight: 800, fill: INK, ls: -2 })}
-${text(24, 164, s.perMonth, { size: 20, weight: 600, fill: MUTED })}
-<g clip-path="url(#tile)">${spark(npm.daily, 150, 280, 72, 120)}</g>`),
+    'npm-version': version(600, 170, false),
+    'npm-downloads': downloads(600, 170, false),
+    'npm-version-m': version(300, 200, true),
+    'npm-downloads-m': downloads(300, 200, true),
   }
 }
