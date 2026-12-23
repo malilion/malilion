@@ -16,6 +16,9 @@ export const shortName = (item, lang) => {
 export const ARROW = '<svg class="arr" viewBox="0 0 40 32"><path fill="currentColor" d="M0 11h22V0l18 16-18 16V21H0z"/></svg>'
 const PLAY = '<svg class="play" viewBox="0 0 60 60"><circle cx="30" cy="30" r="30"/><path fill="#fff" d="M23 16l24 14-24 14z"/></svg>'
 
+/** A word on the split-flap board, one cell per character. */
+const flaps = (word) => [...word].map((ch) => `<s>${ch === ' ' ? '&nbsp;' : ch}</s>`).join('')
+
 export function buildTiles(S, lang, m) {
   const c = COPY[lang], W = m ? 400 : 900, T = {}
   const words = S.words[lang]
@@ -24,7 +27,7 @@ export function buildTiles(S, lang, m) {
   const card = (cls, { slug, name, desc, foot = '', extra = '' }, i = 0) =>
     `<div class="card ${cls} k${i}"><div class="ttl"><h3 data-fit>${esc(name)}</h3></div><div class="aw"></div>${slug === 'all-repos' ? `<div class="pic lionpic"><img src="${S.lion}"><i></i></div>` : pic(slug)}<div class="bd"><p data-fit>${esc(desc)}</p>${foot ? `<div class="ft"><b>${esc(foot)}</b>${ARROW}</div>` : ''}</div>${extra}</div>`
 
-  T.hero = `<div class="hero" id="hero" style="width:${W}px">${S.hero({ c, lang, m, words })}</div>`
+  T.hero = '' // animated: see bento/hero.mjs
   put('cta-explore', 0.5, `<div class="cta a"><b data-fit>${c.explore}</b>${ARROW}</div>`)
   put('cta-ui', 0.5, `<div class="cta b"><b data-fit>${c.tryUi}</b>${ARROW}</div>`)
   put('featured', 1, `<div class="feat">${[
@@ -36,7 +39,7 @@ export function buildTiles(S, lang, m) {
   put('threads', 0.4, `<div class="box thr"><h3>${c.follow.join('<br>')}</h3><b data-fit>@malilion.dev</b></div>`)
   put('ui-docs', 0.5, `<div class="box docs"><div><h3 data-fit>${m ? c.docsShort : c.docs}</h3><p data-fit>${m ? 'Malilion UI' : 'malilion.github.io/MalilionUI'}</p></div>${ARROW}</div>`)
   put('ui-trailer', 0.5, `<div class="box trl"><div><h3>${m ? c.trailerShort : c.trailer.join('<br>')}</h3>${m ? '<p>YouTube</p>' : ''}</div>${PLAY}</div>`)
-  for (const [k, s] of Object.entries(c.sections)) put(`title-${k}`, 1, `<div class="title"><h2>${words[k]}</h2>${words[k] === s ? '' : `<span>${s}</span>`}<i></i></div>`)
+  for (const [k, s] of Object.entries(c.sections)) put(`title-${k}`, 1, `<div class="title"><h2>${flaps(words[k])}</h2>${words[k] === s ? '' : `<span>${s}</span>`}<i></i></div>`)
   CATS[lang].forEach((cat, ci) => {
     const items = INDEX[cat.slug], n = items.filter((i) => i.act !== 'more').length
     put(`band-${cat.slug}`, 1, `<div class="band b${ci}"><h2 data-fit>${m ? cat.name : cat.head}</h2><div><b>${ACT[lang].count(n)}</b>${m ? '' : `<small>${cat.sub}</small>`}</div></div>`)
@@ -51,7 +54,7 @@ export function buildTiles(S, lang, m) {
 /** Layout shared by all styles; each style only adds colour, type and ornament. */
 export const LAYOUT = `
 *{box-sizing:border-box;margin:0;padding:0}html,body{background:transparent}img,svg{display:block}ul,ol{list-style:none}
-.t{padding:6px;position:relative;margin-bottom:8px}.m .t{padding:3px}.hero{position:relative;overflow:hidden}.hero>*{position:absolute}
+.t{padding:6px;position:relative;margin-bottom:8px}.m .t{padding:3px}
 h2,h3,h4{line-height:1.15}.pic{position:relative;overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}.pic i{position:absolute;inset:0}
 .arr{width:34px;flex:none}.aw{display:none}
 .cta{height:74px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 28px;font-size:29px}.cta b{flex:1;white-space:nowrap;overflow:hidden;line-height:1.4}

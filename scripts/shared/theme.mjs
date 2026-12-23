@@ -1,32 +1,30 @@
 // Colours, frame and fonts of the npm and activity cards (../profile-cards), to match the
 // README tiles of this branch. A null colour leaves that ornament out.
-export const GOLD = '#ffe27a'
+export const GOLD = '#ffcb36'
 export const AMBER = null
-export const GOLD2 = '#fff4c4'
-export const RED = '#e0457f'
+export const GOLD2 = '#ffe08a'
+export const RED = '#ff6b3d'
 export const RED2 = null
-export const INK = '#14162a'
-export const WHITE = '#ffffff'
+export const INK = '#211d29'
+export const WHITE = '#eef0f4'
 export const TINT = null
-export const MUTED = '#c9c5ee'
-export const DIM = '#4a4d75'
+export const MUTED = '#c9c6d2'
+export const DIM = '#4a4556'
 
 /** Empty margin around a card, corner radius, and frame lines as [colour, width, inset]. */
-export const PAD = 8
+export const PAD = 6
 export const RADIUS = 20
-export const FRAME = [['#c9b8ff', 7, 0]]
+export const FRAME = []
 
 /** Google Fonts per face, Latin first: D = display, B = body, H = Chinese in small display text. */
 export const FONTS = {
   'D': [
-    'Unbounded:wght@900',
-    'Noto+Sans+TC:wght@900'
+    'Chiron+GoRound+TC:wght@900'
   ],
   'B': [
-    'Archivo:wght@700',
-    'Noto+Sans+TC:wght@700'
+    'Chiron+GoRound+TC:wght@700'
   ],
   'H': [
-    'Noto+Sans+TC:wght@900'
+    'Chiron+GoRound+TC:wght@900'
   ]
 }

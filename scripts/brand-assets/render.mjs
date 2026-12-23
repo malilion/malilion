@@ -1,18 +1,16 @@
 // Draws the README's tiles for one style into assets/brand/<style>/.
-//   python3 prep.py            once, or after changing a picture
 //   node render.mjs <style>    needs Playwright's Chromium and sharp;
 //                              add tile names (hero, ui, now …) to redraw only those
 //
 // Every tile is a .webp, named <tile>-<lang> and, for phones, <tile>-m-<lang>.
-// The hero is an animated .svg: its layers (data-l="…") are pictures moved by the style's CSS.
+// The hero is an animated .svg that the style draws itself (bento/hero.mjs).
 
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 import sharp from 'sharp'
-import { COPY } from './data.mjs'
-import { LAYOUT, buildTiles, esc } from './tiles.mjs'
+import { LAYOUT, buildTiles } from './tiles.mjs'
 
 const { chromium } = createRequire(import.meta.url)('playwright')
 const here = dirname(fileURLToPath(import.meta.url))
@@ -21,6 +19,8 @@ const { default: S } = await import(`./styles/${name}.mjs`)
 const out = join(here, '..', '..', 'assets', 'brand', name)
 if (!only.length) rmSync(out, { recursive: true, force: true })
 mkdirSync(out, { recursive: true })
+mkdirSync(join(here, '.art'), { recursive: true })
+writeFileSync(join(here, '.art', 'lion.svg'), S.lionSvg)
 
 const browser = await chromium.launch()
 const problems = []
@@ -52,18 +52,7 @@ await Promise.all(['en', 'zh'].flatMap((lang) => [false, true].map(async (m) => 
     const el = page.locator(`[id="${id}"]`)
     const to = join(out, `${id}${m ? '-m' : ''}-${lang}`)
     if (id !== 'hero') writeFileSync(`${to}.webp`, await webp(el, 82))
-    else {
-      const layers = await page.evaluate(() => [...new Set([...document.querySelectorAll('#hero>[data-l]')].map((e) => e.dataset.l))])
-      const box = await el.boundingBox()
-      const parts = [S.under?.(box.width, box.height, m) ?? '']
-      for (const l of layers) {
-        await page.evaluate((l) => { for (const e of document.querySelectorAll('#hero>*')) e.style.visibility = e.dataset.l === l ? '' : 'hidden' }, l)
-        const img = `<g class="${l}"><image href="data:image/webp;base64,${(await webp(el, 86)).toString('base64')}" width="${box.width}" height="${box.height}"/></g>`
-        parts.push(img, S.over?.[l]?.(box.width, box.height, m) ?? '')
-      }
-      const c = COPY[lang], aria = esc(`MaliLion. ${c.tag.join(' ')} ${c.sub.join(' ')}`)
-      writeFileSync(`${to}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${box.width} ${box.height}" width="${box.width}" height="${box.height}" role="img" aria-label="${aria}"><title>${aria}</title><style>${S.motion(m)}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>${parts.join('')}</svg>\n`)
-    }
+    else writeFileSync(`${to}.svg`, await S.hero(lang, m))
     count++
   }
   await page.close()
