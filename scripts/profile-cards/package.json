@@ -7,8 +7,8 @@
     "render": "node render.mjs"
   },
   "dependencies": {
-    "@malilion/ui": "0.13.0",
-    "@vue/server-renderer": "3.5.43",
-    "vue": "3.5.43"
+    "@malilion/ui": "0.15.0",
+    "@vue/server-renderer": "3.5.48",
+    "vue": "3.5.48"
   }
 }
