@@ -78,7 +78,7 @@ export const COPY = {
     explore: 'Explore my work',
     tryUi: 'Try Malilion UI',
     uiUnit: 'components',
-    uiSub: ['Lion × tech × metal UI', 'for Vue 3 and React.', 'TypeScript · 2 themes', '0 runtime deps'],
+    uiSub: ['Lion × tech × metal UI', 'for Vue 3 and React.', 'TypeScript · 2 themes,', '0 runtime deps'],
     island: { name: 'Project Island', head: 'An island shaped like a lion. Every side project is a tile.', headM: ['An island shaped like a lion.', 'Every side project is a tile.'] },
     row3: [
       { slug: 'contextlion', name: 'ContextLion', head: 'The web, but AI-ready.' },

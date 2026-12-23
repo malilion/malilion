@@ -1,4 +1,4 @@
-// GitHub activity as comic panels that match the README's brand tiles
+// GitHub activity as panels that match the README's brand tiles
 // (scripts/brand-assets/render.mjs), drawn with the same kit.
 //
 //   pulse      1200 × 340   (the year: total, streaks, best day, weekly bars)
@@ -7,7 +7,7 @@
 //
 // The panels look the same in GitHub's light and dark themes.
 
-import { GOLD, INK, K, RED, WHITE, edge, halftone, lean, panel, rays, svg, text, width } from '../../shared/kit.mjs'
+import { DIM, GOLD, GOLD2, INK, INNER, K, MUTED, RED, RED2, TINT, WHITE, edge, halftone, lean, panel, rays, svg, text, width } from '../../shared/kit.mjs'
 
 const strings = {
   en: {
@@ -52,7 +52,7 @@ function bars(values, x0, x1, bottom, height) {
   return values
     .map((v, i) => {
       const h = Math.max(4, (height * v) / max)
-      return `<polygon points="${lean(x0 + i * step, bottom - h, step * 0.72 + K * h, h)}" fill="${v === max ? RED : v ? GOLD : '#4A4350'}"/>`
+      return `<polygon points="${lean(x0 + i * step, bottom - h, step * 0.72 + K * h, h)}" fill="${v === max ? RED : v ? GOLD : DIM}"/>`
     })
     .join('')
 }
@@ -83,18 +83,18 @@ export function renderBentoCards(profile, lang) {
   // ---------- desktop ----------
   const H = 340
   const L = (y, x = 46) => edge(x, 0, H, y)
-  const pulse = svg(1200, H, pulseAria, `${panel(0, 0, 1200, H, { fill: INK, line: GOLD, art: bars(wk, 40, 1150, H - 24, 150) })}
+  const pulse = svg(1200, H, pulseAria, `${panel(0, 0, 1200, H, { fill: INK, art: bars(wk, 40, 1150, H - 24, 150) })}
 ${text(L(120), 128, total, { size: 112, face: 'D', fill: GOLD })}
-${text(L(164), 168, s.contributions, { size: 24, fill: WHITE })}${text(L(196), 198, s.allTime(n(profile.allTime), new Date(profile.since).getUTCFullYear()), { size: 18, fill: '#C9C2D0' })}
-${stats.map(([k, v], i) => `${text(640 + i * 184, 82, v, { size: 36, face: 'D', fill: WHITE, fit: 168 })}${text(638 + i * 184, 110, k, { size: 17, fill: '#C9C2D0', fit: 170 })}`).join('')}`)
+${text(L(164), 168, s.contributions, { size: 24, fill: WHITE })}${text(L(196), 198, s.allTime(n(profile.allTime), new Date(profile.since).getUTCFullYear()), { size: 18, fill: MUTED })}
+${stats.map(([k, v], i) => `${text(640 + i * 184, 82, v, { size: 36, face: 'D', fill: WHITE, fit: 168 })}${text(638 + i * 184, 110, k, { size: 17, fill: MUTED, fit: 170 })}`).join('')}`)
 
   const tileH = 300
   const l = (y, x = 28) => edge(x, 0, tileH, y)
   const maxPct = Math.max(1, ...langs.map(pct))
-  const languages = svg(400, tileH, langAria, `${panel(0, 0, 400, tileH, { fill: WHITE, art: halftone(-10, 150, 440, 18, 22, '#FFE9BC') })}
+  const languages = svg(400, tileH, langAria, `${panel(0, 0, 400, tileH, { fill: WHITE, art: halftone(-10, 150, 440, 18, 22, TINT) })}
 ${text(l(54), 56, s.languages, { size: 28, face: 'D' })}
 ${langs.map((g, i) => {
-    const y = 96 + i * 42
+    const y = 94 + i * 40
     return `${text(l(y), y, g.label, { size: 18 })}${text(l(y, 356), y, pctText(pct(g)), { size: 18, anchor: 'end' })}<polygon points="${lean(l(y + 16), y + 8, Math.max(8, (322 * pct(g)) / maxPct), 11)}" fill="${[RED, GOLD, INK, '#8D8595', '#C4BECB'][i]}"/>`
   }).join('')}`)
 
@@ -104,22 +104,22 @@ ${rows.map(([v, k], i) => {
     const y = 122 + i * 66
     return `${text(l(y), y, v, { size: 50, face: 'D', fill: fg })}${text(l(y) + width(v, 50, 'D') + 12, y, k, { size: 20, fill: fg, fit: 340 - width(v, 50, 'D') })}`
   }).join('')}`)
-  const redLook = { fill: RED, fg: WHITE, ray: '#F0462D' }
-  const goldLook = { fill: GOLD, fg: INK, ray: '#FFC93F' }
+  const redLook = { fill: RED, fg: WHITE, ray: RED2 }
+  const goldLook = { fill: GOLD, fg: INK, ray: GOLD2 }
 
   // ---------- phone ----------
-  const pulseM = svg(600, 440, pulseAria, `${panel(0, 0, 600, 440, { fill: INK, line: GOLD, art: bars(wk, 30, 570, 418, 130) })}
+  const pulseM = svg(600, 440, pulseAria, `${panel(0, 0, 600, 440, { fill: INK, art: bars(wk, 30, 570, 418, 130) })}
 ${text(edge(28, 0, 440, 110), 122, total, { size: 100, face: 'D', fill: GOLD, fit: 500 })}
 ${text(edge(28, 0, 440, 162), 164, s.contributionsM, { size: 27, fill: WHITE })}
-${stats.map(([k, v], i) => `${text(52 + i * 180, 224, v, { size: 32, face: 'D', fill: WHITE, fit: 164 })}${text(48 + i * 180, 256, k.replace(/ \(.*/, ''), { size: 21, fill: '#C9C2D0', fit: 160 })}`).join('')}`)
+${stats.map(([k, v], i) => `${text(52 + i * 180, 224, v, { size: 32, face: 'D', fill: WHITE, fit: 164 })}${text(48 + i * 180, 256, k.replace(/ \(.*/, ''), { size: 21, fill: MUTED, fit: 160 })}`).join('')}`)
 
-  const small = (y) => edge(14, 0, 240, y)
+  const sx = INNER + 9, sw = 200 - 2 * sx, top = INNER + 27
   const languagesM = svg(200, 240, langAria, `${panel(0, 0, 200, 240, { fill: WHITE })}
-${text(small(40), 42, s.languages, { size: 22, face: 'D', fit: 150 })}
-${langs.slice(0, 4).map((g, i) => `${text(small(80 + i * 42), 80 + i * 42, g.label, { size: 20, fit: 152 })}<polygon points="${lean(small(96 + i * 42), 88 + i * 42, Math.max(6, (150 * pct(g)) / maxPct), 9)}" fill="${[RED, GOLD, INK, '#8D8595'][i]}"/>`).join('')}`)
+${text(sx, top, s.languages, { size: 22, face: 'D', fit: sw })}
+${langs.slice(0, 4).map((g, i) => `${text(sx, top + 33 + i * 38, g.label, { size: 19, fit: sw })}<polygon points="${lean(sx, top + 40 + i * 38, Math.max(6, (sw * pct(g)) / maxPct), 8)}" fill="${[RED, GOLD, INK, '#8D8595'][i]}"/>`).join('')}`)
   const numbersM = (title, rows, aria, { fill, fg, ray }) => svg(200, 240, aria, `${panel(0, 0, 200, 240, { fill, art: rays(190, 20, 400, 22, ray, 5) })}
-${text(small(40), 42, title, { size: 22, face: 'D', fill: fg, fit: 150 })}
-${rows.map(([v, k], i) => `${text(small(92 + i * 56), 92 + i * 56, v, { size: 34, face: 'D', fill: fg, fit: 150 })}${text(small(114 + i * 56), 113 + i * 56, k, { size: 19, fill: fg, fit: 150 })}`).join('')}`)
+${text(sx, top, title, { size: 22, face: 'D', fill: fg, fit: sw })}
+${rows.map(([v, k], i) => `${text(sx, top + 41 + i * 51, v, { size: 32, face: 'D', fill: fg, fit: sw })}${text(sx, top + 59 + i * 51, k, { size: 17, fill: fg, fit: sw })}`).join('')}`)
 
   return {
     'activity-pulse': pulse,

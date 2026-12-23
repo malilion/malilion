@@ -1,13 +1,14 @@
-// Writes scripts/shared/glyphs.json: the outlines of every character the README
-// tiles use. Run it after adding new words (`npm run build` does both steps).
+// Writes scripts/shared/glyphs.json: the outlines of every character the
+// npm and activity cards use. Run `npm run glyphs` after adding words there.
 //
 // Fonts are downloaded from Google Fonts into .fonts/ (not committed). All are
-// under the SIL Open Font License: Dela Gothic One, Archivo, Noto Sans TC.
+// under the SIL Open Font License; ../shared/theme.mjs names them.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import opentype from 'opentype.js'
+import { FONTS } from '../shared/theme.mjs'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const cache = join(here, '.fonts')
@@ -26,14 +27,11 @@ async function font(name, family) {
   return opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength))
 }
 
-const dela = await font('dela', 'Dela+Gothic+One')
-const black = await font('noto-tc-900', 'Noto+Sans+TC:wght@900')
-const bold = await font('noto-tc-700', 'Noto+Sans+TC:wght@700')
-const archivo = await font('archivo-700', 'Archivo:wght@700')
-const FACES = { D: [dela, black], B: [archivo, bold], H: [black] }
+const FACES = {}
+for (const [face, families] of Object.entries(FONTS)) FACES[face] = await Promise.all(families.map((f) => font(f.replace(/\W+/g, '-'), f)))
 
 // Every character in the files that hold copy, plus printable ASCII.
-const sources = ['data.mjs', '../profile-cards/cards/bento.mjs', '../profile-cards/cards/npm.mjs']
+const sources = ['../profile-cards/cards/bento.mjs', '../profile-cards/cards/npm.mjs']
 const ascii = Array.from({ length: 95 }, (_, i) => String.fromCharCode(32 + i)).join('')
 const chars = new Set(ascii + '©×·–—→，。、：（）' + sources.map((f) => readFileSync(join(here, f), 'utf8')).join('').replace(/[\x00-\x1f]/g, ''))
 
