@@ -2,13 +2,12 @@
   "name": "brand-assets",
   "private": true,
   "type": "module",
-  "description": "Draws the profile README's comic-style tiles into assets/brand/comic.",
+  "description": "Draws the profile README's tiles.",
   "scripts": {
-    "glyphs": "node build-glyphs.mjs",
-    "render": "node render.mjs",
-    "build": "node build-glyphs.mjs && node render.mjs"
+    "glyphs": "node build-glyphs.mjs"
   },
   "devDependencies": {
-    "opentype.js": "1.3.4"
+    "opentype.js": "1.3.4",
+    "sharp": "0.34.4"
   }
 }
